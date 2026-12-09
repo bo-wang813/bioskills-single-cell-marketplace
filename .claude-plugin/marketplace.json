@@ -1,0 +1,13 @@
+{
+  "name": "bioskills-single-cell-marketplace",
+  "owner": {
+    "name": "bioSkills community"
+  },
+  "plugins": [
+    {
+      "name": "bioskills-single-cell",
+      "source": "./plugins/bioskills-single-cell",
+      "description": "Single-cell analysis skills from GPTomics/bioSkills"
+    }
+  ]
+}
